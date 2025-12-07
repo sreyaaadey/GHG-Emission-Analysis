@@ -1,0 +1,51 @@
+﻿Country,Year,Sector,SubSector,Gas,Emissions (MtCO₂e),GWP_Factor
+World,2020,Energy,Electricity,CO2,14200,1
+World,2020,Energy,Fuel Combustion,CO2,6200,1
+World,2020,Transport,Road,CO2,5900,1
+World,2020,Transport,Aviation,CO2,1100,1
+World,2020,Industry,Cement,CO2,2700,1
+World,2020,Industry,Steel,CO2,3100,1
+World,2020,Agriculture,Livestock,CH4,3800,27.2
+World,2020,Agriculture,Rice Cultivation,CH4,1200,27.2
+World,2020,Waste,Landfills,CH4,1300,27.2
+World,2020,Waste,Wastewater,CH4,600,27.2
+World,2021,Energy,Electricity,CO2,14500,1
+World,2021,Energy,Fuel Combustion,CO2,6400,1
+World,2021,Transport,Road,CO2,6000,1
+World,2021,Transport,Aviation,CO2,1300,1
+World,2021,Industry,Cement,CO2,2800,1
+World,2021,Industry,Steel,CO2,3250,1
+World,2021,Agriculture,Livestock,CH4,3850,27.2
+World,2021,Agriculture,Rice Cultivation,CH4,1250,27.2
+World,2021,Waste,Landfills,CH4,1350,27.2
+World,2021,Waste,Wastewater,CH4,650,27.2
+World,2022,Energy,Electricity,CO2,14800,1
+World,2022,Energy,Fuel Combustion,CO2,6600,1
+World,2022,Transport,Road,CO2,6300,1
+World,2022,Transport,Aviation,CO2,1500,1
+World,2022,Industry,Cement,CO2,2950,1
+World,2022,Industry,Steel,CO2,3350,1
+World,2022,Agriculture,Livestock,CH4,3900,27.2
+World,2022,Agriculture,Rice Cultivation,CH4,1300,27.2
+World,2022,Waste,Landfills,CH4,1400,27.2
+World,2022,Waste,Wastewater,CH4,700,27.2
+World,2023,Energy,Electricity,CO2,15000,1
+World,2023,Energy,Fuel Combustion,CO2,6750,1
+World,2023,Transport,Road,CO2,6450,1
+World,2023,Transport,Aviation,CO2,1650,1
+World,2023,Industry,Cement,CO2,3000,1
+World,2023,Industry,Steel,CO2,3450,1
+World,2023,Agriculture,Livestock,CH4,3950,27.2
+World,2023,Agriculture,Rice Cultivation,CH4,1330,27.2
+World,2023,Waste,Landfills,CH4,1420,27.2
+World,2023,Waste,Wastewater,CH4,720,27.2
+World,2024,Energy,Electricity,CO2,15200,1
+World,2024,Energy,Fuel Combustion,CO2,6900,1
+World,2024,Transport,Road,CO2,6600,1
+World,2024,Transport,Aviation,CO2,1750,1
+World,2024,Industry,Cement,CO2,3100,1
+World,2024,Industry,Steel,CO2,3550,1
+World,2024,Agriculture,Livestock,CH4,4000,27.2
+World,2024,Agriculture,Rice Cultivation,CH4,1350,27.2
+World,2024,Waste,Landfills,CH4,1450,27.2
+World,2024,Waste,Wastewater,CH4,750,27.2
