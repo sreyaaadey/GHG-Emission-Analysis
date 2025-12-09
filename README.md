@@ -9,15 +9,21 @@ It includes:
 - Data analysis done using R
 
 Emissions Summary Across 5 Years
+
 Total emissions (2020–2024): 212,620 million tonnes of CO₂-equivalent
+
 Number of sectors analysed: 5
+
 Highest emitting sector: Energy sector
+
 Energy emissions: 106,550 million tonnes CO₂e
+
 Share of total emissions: 50.11%
 
 So, the Energy sector alone accounts for roughly half of all emissions, indicating a heavy dependence on fossil fuel–based power generation, industrial heat, and transport energy use.
 
 WHAT WE CAN DO ABOUT IT -
+
 Finding that the Energy sector contributes 50.11% of total emissions immediately highlights it as the largest and most urgent area for climate action. This indicates that decarbonizing the energy system will have the greatest impact on national emission reduction goals.Because the Energy sector is responsible for over half of total emissions, governments can prioritize a range of mitigation strategies, including:
 
 - Accelerating renewable energy deployment such as solar, wind, hydro, geothermal, and bioenergy
